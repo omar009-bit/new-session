@@ -13,11 +13,11 @@ Editor version. Brackets = visuals and timing. Narration is identical to SCRIPT-
 
 ## Script
 
-[0:00 COLD OPEN. Swamp at sunrise, cypress trees with moss, flat aluminium fishing boat, one fisherman. A 10-ft alligator slides off the bank and swims straight at the boat.]
-Louisiana. The biggest river swamp in America. A ten-foot alligator slides off the bank… and swims straight at a fishing boat.
+[0:00 COLD OPEN. Swamp at sunrise, cypress trees with moss, flat aluminium fishing boat. A fisherman reels in a catfish. A 10-ft alligator slides off the bank and swims straight at the fish on his line. Fisherman panics, pulls the rod back.]
+Louisiana. The biggest river swamp in America. A fisherman reels in a catfish… and a ten-foot alligator comes straight for it.
 
-[0:07 The alligator STOPS. A huge shadow falls on the water. Camera tilts UP from the legs: ADULT Spinosaurus mirabilis standing waist-deep behind the boat. Curved sword-shaped crest on the head. A small white egret sits on the crest. On screen by 0:08.]
-Then it stops… and turns around. Because standing in the water behind the boat is something no alligator has ever seen.
+[0:06 The alligator STOPS a few feet from the boat. Its eyes look up, past the fisherman. It spins around and swims away FAST. The fisherman, confused, slowly turns around. A huge shadow falls over the boat. Camera tilts UP from the legs: ADULT Spinosaurus mirabilis standing waist-deep right behind him. Curved sword-shaped crest on the head. A small white egret sits on the crest. On screen by 0:10.]
+Then the alligator stops. And swims away as fast as it can. It's not scared of the fisherman. It's scared of what's standing in the water right behind him.
 
 A dinosaur with a sword on its head.
 
@@ -147,8 +147,8 @@ So… swimmer or wader? You can swim if you have to. But every time you survived
 [8:05 Text: 'The debate continues'. Small split of scientists' sketches.]
 To be fair, scientists are still arguing, and some think Spinosaurus did a bit of both. But here in Louisiana… you've made your choice.
 
-[8:13 CALLBACK TO 0:00. Same shot: sunrise, fishing boat, an alligator slides off the bank toward it… stops… turns around. Camera tilts up the legs to the crest. The egret finally flies off.]
-Back where we started. An alligator slides toward a fishing boat… stops… and turns around. Because every alligator in this swamp knows that face now.
+[8:13 CALLBACK TO 0:00. Same shot: a fisherman reels in a fish, an alligator comes for it… stops… swims away fast. Camera tilts up the legs to the crest. The fisherman just waves. The egret finally flies off.]
+Back where we started. A fisherman reels in a fish. An alligator comes for it… stops… and swims away. Because every alligator in this swamp knows that face now.
 
 You're the hell heron of Louisiana.
 
