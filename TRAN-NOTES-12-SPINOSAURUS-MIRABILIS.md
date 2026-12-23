@@ -1,7 +1,7 @@
 # Tran notes: Video 12, Spinosaurus mirabilis (Louisiana)
 
 ## 5 must-follow rules
-1. **Danger in the first 5 seconds:** an alligator goes for a fisherman's catfish, then STOPS and swims away scared. The fisherman turns around and the camera tilts up to the ADULT right behind him (on screen by 0:10). The ending (8:13) is the SAME shot.
+1. **Danger in the first 5 seconds:** an alligator swims at a fishing boat, then STOPS and flees. **The narration doesn't say it's scared, so the animation must SHOW it:** eyes look up past the fisherman, it spins and swims away fast. Then the fisherman turns around and the camera tilts up to the ADULT right behind the boat (on screen by 0:10). The ending (8:13) is the SAME shot.
 2. **The crest is the star.** A tall, curved, sword-shaped (scimitar) crest on the head, NOT the classic Spinosaurus sail look on the head. Keep a back sail, but the head crest must be obvious in every adult shot. This is what makes it "mirabilis".
 3. **Every animal it fights appears once:** fire ants, alligator gar, the big alligator. No repeats.
 4. **Running gag:** the same small white cattle egret rides on its head from 2:25 to the end (flies off in the very last shot).
