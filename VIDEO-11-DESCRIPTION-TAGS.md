@@ -1,9 +1,9 @@
 # Video 11: Upload text (Brachiosaurus)
 
 ## TITLE
-What If a Brachiosaurus Was Born Today?
+What If a Brachiosaurus Was Born in Colorado Today?
 
-(Backup to try later in Test & Compare: "What If a Brachiosaurus Was Born in Colorado Today?")
+(Changed Dec 23 from "What If a Brachiosaurus Was Born Today?": Prehistorically (75K) and Fossil Files (33K) posted the exact same title.)
 
 ## DESCRIPTION (paste everything between the lines)
 ---
@@ -90,4 +90,4 @@ what if a brachiosaurus was born today, brachiosaurus, brachiosaurus colorado, g
 5. **Made for kids: No.**
 6. **Playlist:** "What If Extinct Animals Were Born Today?"
 7. **End screen:** Subscribe + the Carnotaurus video.
-8. **Thumbnail:** main = `thumbnails/thumbnail-brachio-wrong-dinner-FINAL.jpg` ("WRONG DINNER", trail cam, wolves). Optional Test & Compare: `thumbnail-brachio-highway-RED.jpg` ("HIGHWAY CLOSED").
+8. **Thumbnail:** changed Dec 23 to `thumbnails/thumbnail-brachio-highway-RED.jpg` ("HIGHWAY CLOSED", colour dashcam). The trail cam "WRONG DINNER" got 3.0% CTR on 13.9K impressions in the first 22 h; rival thumbnails in suggested all use the same red-text trail-cam look.
