@@ -1,0 +1,11 @@
+# Competitor thumbnails downloaded for reference only (not ours to publish)
+thumbnails/ref/
+thumbnails/ref-born/
+thumbnails/cmp/
+thumbnails/deino/
+# Secrets and local junk
+.env
+.env.*
+__pycache__/
+*.pyc
+.DS_Store
