@@ -116,3 +116,20 @@ First 3 test videos (pets get the biggest views; the chicken connects to our din
 
 Stop rule: if none of the 3 passes ~5K views within 2 weeks, stop and put the time back into Extinct Newborn.
 Unknown: which countries Mayars' audience comes from (the user doesn't want India-majority). Check our own geography after video 1.
+
+### Second flood check (Dec 24, same day): the picture changed
+
+Narrated long-form "your pet's ancestors" videos already exist, and almost all are failing:
+| Video | Channel | Length | Views | Age |
+|---|---|---|---|---|
+| From Monster to Windowsill: Who Was Your Cat's First Ancestor? | LIGHT STORIES | 13:25 | 16 | 12 days |
+| Your Dog Evolved From a 40 Million Year Old Hunter | Evolve Wilds | 10:02 | 23 | 2 weeks |
+| How a Wolf Became Your Dog | Ancient Humans Journal | 11:50 | 0 | 1 day |
+| Every Ancestor Your Dog Ever Had | Scout's Theory (3.2K subs) | 13:21 | 16.8K | 1 month |
+
+What IS winning in pet evolution right now is short, visual-first, no-story:
+- EvoFlow: "From a Single Cell to a Cat" 309K (13 days, 2:04), "From a Single Cell to a Dog" 75K (8 days, 2:00), "The 3.5 Billion Year Journey of Cats" 422K (4:25). Already copied: Kiwi Explains "Cat Evolution in 2 Minutes!" 4.8K in 1 day.
+- Mayars: music-only, no narration (works in every language).
+- Related, also hot and already copied: "pet dropped into prehistory" (Jurassiko 225K → Fossil Arena, Pawssil copies) and "2 animals left on islands for millions of years" (Left Alone 828K in 9 days → Isle of Evolution, Evolution Simulator, 2DVERSE, Titan Island, Ryan Docs copies).
+
+Conclusion: the "narrated story" twist is NOT an untested gap; at least 4 channels tried it in the last month and 3 got almost nothing. The whole animal-evolution space is filling fast. Recommendation: don't start the dog script yet. Confidence that a narrated long-form version would work: low.
