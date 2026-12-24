@@ -145,3 +145,16 @@ Conclusion: the "narrated story" twist is NOT an untested gap; at least 4 channe
   | Mayars (mixed: travel + evolution) | Japan 16%, US 12%, India 11% | ~$3.96 |
 - Read: India is NOT the main audience (US is first), but it is a solid second. **RPM is low (~$1–2)**: 100K views ≈ $100–200. Audience is mostly men 25–44, not the older, better-paying audience Andrew describes.
 - Variance (Andrew): don't repeat the exact "rewind + 5 cards" template every video. Rotate the script format from video 2 on.
+
+### Correction (Dec 24): RPM numbers are Nexlev ESTIMATES, not real
+- `get_geography_revenue` gives the same number for "category RPM" and "channel RPM" on every channel checked, and it estimates RPM even for channels that can't be monetized (Extinct Newborn, 43 subs: "$1.51"; EVO Tales, 580 subs: "$1.08"). It's a model, not real data. Only YouTube Studio on a monetized channel shows real RPM.
+- Same-tool comparison with "born today" channels:
+  | Channel | Nexlev category | Est. RPM | Top countries |
+  |---|---|---|---|
+  | StickMania | Animation | ~$2.68 | US 27%, India 7% |
+  | NOWBORN | History & Documentary | ~$1.56 | US 30%, India 6% |
+  | Extinct Newborn | History & Documentary | ~$1.51 | US 32%, India 4% |
+  | EvoFlow | Animals & Nature | ~$1.85 | US 25%, India 11% |
+  | EVO Tales | Animals & Nature | ~$1.08 | US 21%, India 9% |
+- Conclusion: by the same estimate, pet evolution sits in the same range as Extinct Newborn's niche (same kind of audience: US men 25–44). **RPM is not a reason to prefer one over the other.** India share is a bit higher for the evolution channels (9–11% vs 4–7%) but the US is first everywhere.
+- Variance: the handbook (Andrew's 4th video) says new channels need "several script formats and rotating packaging from day one", and also says that's his theory, not a YouTube rule. Applying it to the cat/chicken videos was my interpretation. Corrected advice: keep the "rewind" series, vary the hook, dangers, cards, ending and thumbnail style each video.
