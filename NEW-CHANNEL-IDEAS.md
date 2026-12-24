@@ -93,3 +93,26 @@ I checked 7 more directions. Every format that gets a hit is copied by 10–20 n
 1. **No second channel for now.** Put the effort into Extinct Newborn (still 64% suggested traffic, 500–700 views/day).
 2. **Cheap test inside Extinct Newborn instead:** one "I simulated…"-style spin-off on the existing channel (for example a herd born today, followed for 10 years with a population counter). If it beats the channel average, you've tested the format for free.
 3. If you still want a second channel later: check faceless outliers once a week and only jump on a premise that is under 2 weeks old with 3 or fewer copies.
+
+---
+
+## UPDATE 3 (Dec 24): evolution-story angles, after EVO Tales
+
+Context: EVO Tales (@evotaleschannel, started Dec 16, 2026) got 121K and 65K on its first two videos (a whole lineage told forward: tiny ancestor → today → future). The topic itself is crowded (8+ small channels did whale evolution this month for 37–200 views); they win on packaging. The user wants to test early, 3 videos, with Tran animating and Extinct Newborn keeping its schedule.
+
+| Angle | Demand | Competition | Verdict |
+|---|---|---|---|
+| **Reverse: start from a pet today, go back in time** | Proven: Mayars Samurai Academy "Golden Retriever \| Reverse Evolution" 9.1M, "Scottish Fold" 4.7M, "Persian Cat" 1.6M, "White Horse" 492K | Mayars is an unfocused channel (travel guides, English lessons, history) and its videos are **music-only AI slideshows with labels, no narration, no story**. Hit-or-miss (Koala 7.6K, Elephant 481). One narrated video: Scout's Theory "Every Ancestor Your Dog Ever Had" 16.8K. Searching "reverse evolution" this month shows almost no animal copycats. | **BEST. Proven demand, no one tells it as a story.** |
+| Evolution races (two lineages, who survived) | No clear demand found | Almost empty | Unproven: risky |
+| Dead ends (lineages that almost made it) | Weak | EVO Tales already did giant penguins | Too close to EVO Tales |
+
+### Recommended format
+"Your [pet], rewound": a narrated story that starts with a pet everyone knows today and goes back one ancestor at a time. Each stop is a scene with a danger (Extinct Newborn's strength), not a slideshow. Tran's 3D. 10–12 min.
+
+First 3 test videos (pets get the biggest views; the chicken connects to our dinosaur audience):
+1. Dog ("Your Dog, Rewound 60 Million Years"). Mayars' Golden Retriever title is taken, so use the general dog angle.
+2. House cat.
+3. Chicken → back to the dinosaurs. Long-form is open (Spinosnack's "Why Does EVERY Dinosaur Evolve Into a Chicken?" 166K is a different idea); shorts are crowded.
+
+Stop rule: if none of the 3 passes ~5K views within 2 weeks, stop and put the time back into Extinct Newborn.
+Unknown: which countries Mayars' audience comes from (the user doesn't want India-majority). Check our own geography after video 1.
