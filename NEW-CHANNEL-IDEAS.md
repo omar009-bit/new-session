@@ -133,3 +133,15 @@ What IS winning in pet evolution right now is short, visual-first, no-story:
 - Related, also hot and already copied: "pet dropped into prehistory" (Jurassiko 225K → Fossil Arena, Pawssil copies) and "2 animals left on islands for millions of years" (Left Alone 828K in 9 days → Isle of Evolution, Evolution Simulator, 2DVERSE, Titan Island, Ryan Docs copies).
 
 Conclusion: the "narrated story" twist is NOT an untested gap; at least 4 channels tried it in the last month and 3 got almost nothing. The whole animal-evolution space is filling fast. Recommendation: don't start the dog script yet. Confidence that a narrated long-form version would work: low.
+
+### Comment + audience check (Dec 24, applying Andrew's 4th video)
+- Mayars "Golden Retriever" top comments: almost all short "cute dog ❤" comments, many in Hindi/Bengali. Creator's pinned note: the SERIOUS version (Golden Retriever) beat the playful one, "let the history of evolution itself be the entertainment"; 110K subs from that one video.
+- EVO Tales whale (121K) has only 19 comments: viewers suggest next animals (crocodile, penguin, bird, ostrich). EvoFlow cat (309K) has 12 comments. Very low engagement in this space.
+- Nexlev audience estimates (channel-wide):
+  | Channel | Top countries | Est. RPM |
+  |---|---|---|
+  | EVO Tales | US 21%, India 9%, Philippines 3%, UK 2.5% | ~$1.08 |
+  | EvoFlow | US 25%, India 11%, Philippines 3%, UK 3% | ~$1.85 |
+  | Mayars (mixed: travel + evolution) | Japan 16%, US 12%, India 11% | ~$3.96 |
+- Read: India is NOT the main audience (US is first), but it is a solid second. **RPM is low (~$1–2)**: 100K views ≈ $100–200. Audience is mostly men 25–44, not the older, better-paying audience Andrew describes.
+- Variance (Andrew): don't repeat the exact "rewind + 5 cards" template every video. Rotate the script format from video 2 on.
