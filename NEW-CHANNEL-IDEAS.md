@@ -161,7 +161,7 @@ Conclusion: the "narrated story" twist is NOT an untested gap; at least 4 channe
 
 ## Dog/pet channel: name, profile picture, banner (Dec 25)
 Name checks on YouTube: "Rewound" (10+ channels, one already does "what if you were born as…"), "Pet Rewind" (taken), "Ancestor Mode" (15+), "Still Wild Inside"/"Wild Within" (taken), "Wildback" (taken).
-- PICK: **Pets Unwound** (no channel with this name; only "The Unwound Hound", a dog-calming music channel). Fits the rewind format, and works for dogs, cats and chickens.
-- Backup: "Unwound Pets".
+- UPDATED: the channel will cover more than pets (user, Dec 25), so the pick is now **Animals Unwound**. No channel uses this name. Similar names: "Animal Unwind" (pet-business vlogs) and "The Unwound Hound" (dog-calming music). Risk: "unwound" can be read as "unwind" (relax).
+- (Old pick, pets only: Pets Unwound.)
 - Profile picture: a pet's face split down the middle. Left half: a golden retriever. Right half: a gray wolf. A small white rewind symbol (⏪) under the chin. Plain dark-teal background. No text.
-- Banner (2560x1440; keep everything important inside the middle 1546x423): left to right, a modern dog → a wolf → an Ice Age wolf, fading backward, with a rewind bar across the bottom. Text: "PETS UNWOUND". Tagline: "Every pet was once wild." Optional: "New video every week".
+- Banner (2560x1440; keep everything important inside the middle 1546x423): left to right, a modern dog → a wolf → an Ice Age wolf, fading backward, with a rewind bar across the bottom. Text: "ANIMALS UNWOUND". Tagline: "Every pet was once wild." Optional: "New video every week".
