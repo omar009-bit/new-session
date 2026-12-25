@@ -90,3 +90,16 @@ Read: best copy 12.9K; most copies get under 500. Expect hundreds to low thousan
 Related demand: Rough Win "5 Prehistoric Bears So Huge…" 64K in 7 days (5P1mwfKBrYI); Звери Эпох Arctodus 54K (j77Pto-5cZk); Wild World 148K (Inz4haNjXTE).
 Also ~15 general "Why you'd never want to meet a short-faced bear" videos in 2 weeks, almost all under 300 views (mass AI channels).
 Read: demand is real and fresh (52.8K + 64K this week). Only 4 "born today"-type copies so far, but 3 came in the last 5 days, right after More Wild's hit. Better than Sarcosuchus (13 copies, best 12.9K). Move fast.
+
+### Video 12 (Spinosaurus) retention graph (Dec 25)
+Read off the graph (8:24 video):
+- 0:00 98% → 0:24 ~57%: steepest drop. In the script, the thumbnail moment (gator flees the Spino) pays off at 0:10, then a hard cut to an egg at 0:11 and an info block (basin name, how fire ants raft).
+- 0:24 → 1:20 ~42%: slow fall through the fire ants. That part works.
+- 1:20 → 1:37 ~34%: a second clear step = the science block ("named in 2026… swimmer or wader?" split screen).
+- 2:00 ~30% → 7:50 ~18%: almost flat. Whoever stays past 2 minutes mostly finishes. The middle and end are NOT the problem.
+- End ~11%: end screen.
+Lessons for the next script:
+1. Don't pay off the thumbnail in 10 seconds and then switch to a baby. Open with the big moment but leave it unresolved ("this fight happens at the end") so it's a promise.
+2. No science or explanation block in the first 2 minutes. One short line max, and only inside action.
+3. Front-load the action: there should be danger on screen in every shot of the first 2 minutes.
+This matches the planned variable test (script format: a clear goal or open loop in the first 10 seconds).
