@@ -78,3 +78,15 @@ Cheap length test idea: a long compilation of our own videos ("What If 10 Prehis
 Extra interest: Sarcosuchus was just added to Jurassic World Evolution 3 and Primal Isle Evolution; game videos get 8K–32K (young gamer audience).
 NOWBORN (the 1M Deinosuchus channel) has not done it. Its latest picks are obscure animals (Mahamba, Yacumama 98K, Thalassotitan, Beelzebufo), now at ~17 min, and most new ones get 2.7K–15K.
 Read: best copy 12.9K; most copies get under 500. Expect hundreds to low thousands for us. Short-faced bear has 1 copy (Fossil Wakes 18K).
+
+### Flood check: giant short-faced bear (Dec 25). VERDICT: OPEN but warming fast
+"In today's world" bear videos (last 4 weeks):
+- More Wild "I Simulated the Giant Short-Faced Bear in Our World, It Was a Disaster" 52.8K in 6 days (AT3EpPnpK2Y)
+- Fossil Wakes "The Biggest Bear in History Has Returned" 18K, 2 wks (qDmaYUUJmIk)
+- Beyond the Extinct "Could the Giant Short-Faced Bear Beat Every Modern Predator?" 713, 4 wks (7CXp4lRlow0)
+- Misplaced Era "The Giant Bear That Shouldn't Exist Today" 160, 1 day (-sSvQVkuiAk)
+- WildNyx "What If a Short-faced Bear Was Born Today?" 23, 5 days (rzuaQiYiPKE)
+- RDGTAPlay "What If a Giant Short-Faced Bear Was Born Today?" 13, 3 days (iVFiZxONP-w)
+Related demand: Rough Win "5 Prehistoric Bears So Huge…" 64K in 7 days (5P1mwfKBrYI); Звери Эпох Arctodus 54K (j77Pto-5cZk); Wild World 148K (Inz4haNjXTE).
+Also ~15 general "Why you'd never want to meet a short-faced bear" videos in 2 weeks, almost all under 300 views (mass AI channels).
+Read: demand is real and fresh (52.8K + 64K this week). Only 4 "born today"-type copies so far, but 3 came in the last 5 days, right after More Wild's hit. Better than Sarcosuchus (13 copies, best 12.9K). Move fast.
