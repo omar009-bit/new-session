@@ -69,3 +69,12 @@ Cheap length test idea: a long compilation of our own videos ("What If 10 Prehis
 | Gigantopithecus | Land Beasts 2.1K; 8 copies at 2–527 | Open, but copies flop; not a predator |
 | **Sarcosuchus (SuperCroc)** | Nb Explainer 4.8K; Prey Radius "giant croc on your street" 8.7K; ~6 more <500 | No big channel. Crocs are the strongest group in the niche (NOWBORN Deinosuchus 1M, Purussaurus 499K/99K). Crowding with small copies |
 | **Giant short-faced bear** | Fossil Wakes 18K (2 wks); 1 copy (23 views) | No big channel, few copies. Demand shown: Spinosnack bear simulation 188K, Fossil "Polar Bear vs every Ice Age predator" 3.4M |
+
+### Flood check: Sarcosuchus (Dec 25). VERDICT: CROWDED (many small copies, no big leader)
+"Born today"-type Sarcosuchus videos in the last 4 weeks: ~13.
+- Jawtime "Would Sarcosuchus Survive in Today's World?" 12.9K (13 days) · Prey Radius "Giant Crocodile on Your Street" 8.7K · Nb Explainer 4.8K · Animal Anatomy 1.1K
+- Under 500: Nowzoic 448, Beasts Next Door 257 (6d), Misplaced Era 210 (2d), SpinoJackson 206, Alive Today 181, Aurelis Earth 166 (4d), Corner Store Archives 105, Earth's Lost Memory 99, Apex Unknown 93 (26 min)
+- 3 new ones in the last week, all under 260 views.
+Extra interest: Sarcosuchus was just added to Jurassic World Evolution 3 and Primal Isle Evolution; game videos get 8K–32K (young gamer audience).
+NOWBORN (the 1M Deinosuchus channel) has not done it. Its latest picks are obscure animals (Mahamba, Yacumama 98K, Thalassotitan, Beelzebufo), now at ~17 min, and most new ones get 2.7K–15K.
+Read: best copy 12.9K; most copies get under 500. Expect hundreds to low thousands for us. Short-faced bear has 1 copy (Fossil Wakes 18K).
