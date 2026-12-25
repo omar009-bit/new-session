@@ -48,3 +48,14 @@ Our views by Dec 25: T. rex 2,962 · Therizinosaurus 1,813 · Carnotaurus 1,913 
 | Saber-tooth | Iceage Reborn 50K, mister prehistoric 18K, Jurassic Today 14K | rest <500 | No big channel yet; famous predator |
 | Woolly mammoth | Land Beasts 9K, mister prehistoric 7K | rest <2K | No one above 10K; but our Mastodon got 717 |
 Longer versions (20–57 min) are getting views: Jurassic Storytime Velociraptor 27 min 108K; "25 Prehistoric Animals" 57 min 62K (Andrew's length point).
+
+### Do longer videos do better? (Dec 25 check)
+| Channel | Long videos (18 min+) | Shorter videos (7–12 min) |
+|---|---|---|
+| Jurassic Storytime (10.7K subs, started Dec 4) | Velociraptor 27 min 107K; 25 animals 57 min 61K; Utahraptor 9.8K; Baryonyx 9.5K; Yutyrannus 8.4K; Megaraptor 7.9K; newest: Pack 3.1K, Deinonychus 1.4K, Pteranodon 1.1K, Albertosaurus 710 | Saber-tooth 9:29 26K; Spinosaurus 9:53 7.8K; Titanoboa 2.5K; Gorilla 2.3K; Florida 1.9K |
+| mister prehistoric (242 subs, all ~20 min, daily) | Saber-tooth 18K; Dire wolf 12K; Mammoth 7.2K; Orca 4.5K; others 130–2.4K | — |
+| Spinosnack (622K subs) | T. rex every era 29 min 466K; theories 57 min 1M; 6-hour movie 77K | Amber 16 min 790K; Orca twin 12 min 441K |
+| Biggest "born today" hits | NOWBORN Spinosaurus 17 min 44K | NOWBORN Deinosuchus 10:31 1M; Purussaurus 9:34 499K; Livyatan 10:18 470K; StickMania Mosasaurus 12:29 357K |
+Read: mixed. The 1M/500K "born today" hits are ~10 min. Long helps some small channels (mister prehistoric: 242 subs, median ~2K, better than ours) but Jurassic Storytime's newest long videos fell to ~1K. Length alone is not the winning variable here.
+Saber-tooth update: also Jurassic Storytime "Could a Saber-Tooth Cat Survive in Today's America?" 26K. Now 4 channels at 14K–50K: getting crowded.
+Cheap length test idea: a long compilation of our own videos ("What If 10 Prehistoric Animals Were Born Today?", like Jurassic Storytime's 57-min 61K) with a new intro and links between stories. Almost no new animation.
