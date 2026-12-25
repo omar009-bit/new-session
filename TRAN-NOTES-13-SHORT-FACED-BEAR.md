@@ -23,6 +23,6 @@
 | 6:57 | Car door peeled back; giant track + ruler; paintballs |
 | 8:05 | Wildfire; walks INTO the smoke; red SPEEDING KILLS BEARS sign; ranger loads a deer |
 | ~8:33 | Same shot as frame 1. The bear's eyes go past her to the deer. She lowers the rifle, drops the tailgate |
-| ~9:10 | California flag (grizzly) → dawn under Half Dome |
+| ~9:02 | California flag (grizzly) → dawn under Half Dome |
 
 Sketchfab: list every model's name, author and link for the description (CC BY).
