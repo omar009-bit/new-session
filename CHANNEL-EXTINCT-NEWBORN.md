@@ -59,3 +59,13 @@ Longer versions (20–57 min) are getting views: Jurassic Storytime Velociraptor
 Read: mixed. The 1M/500K "born today" hits are ~10 min. Long helps some small channels (mister prehistoric: 242 subs, median ~2K, better than ours) but Jurassic Storytime's newest long videos fell to ~1K. Length alone is not the winning variable here.
 Saber-tooth update: also Jurassic Storytime "Could a Saber-Tooth Cat Survive in Today's America?" 26K. Now 4 channels at 14K–50K: getting crowded.
 Cheap length test idea: a long compilation of our own videos ("What If 10 Prehistoric Animals Were Born Today?", like Jurassic Storytime's 57-min 61K) with a new intro and links between stories. Almost no new animation.
+
+### More animals checked (Dec 25)
+| Animal | Best "born today" video | Read |
+|---|---|---|
+| Giganotosaurus | StickMania 2.3M | Taken |
+| Terror bird | NOWBORN 52K | Taken |
+| Stegosaurus | Back From Extinction 14K | Herbivore, weak |
+| Gigantopithecus | Land Beasts 2.1K; 8 copies at 2–527 | Open, but copies flop; not a predator |
+| **Sarcosuchus (SuperCroc)** | Nb Explainer 4.8K; Prey Radius "giant croc on your street" 8.7K; ~6 more <500 | No big channel. Crocs are the strongest group in the niche (NOWBORN Deinosuchus 1M, Purussaurus 499K/99K). Crowding with small copies |
+| **Giant short-faced bear** | Fossil Wakes 18K (2 wks); 1 copy (23 views) | No big channel, few copies. Demand shown: Spinosnack bear simulation 188K, Fossil "Polar Bear vs every Ice Age predator" 3.4M |
