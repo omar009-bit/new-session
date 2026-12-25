@@ -158,3 +158,10 @@ Conclusion: the "narrated story" twist is NOT an untested gap; at least 4 channe
   | EVO Tales | Animals & Nature | ~$1.08 | US 21%, India 9% |
 - Conclusion: by the same estimate, pet evolution sits in the same range as Extinct Newborn's niche (same kind of audience: US men 25–44). **RPM is not a reason to prefer one over the other.** India share is a bit higher for the evolution channels (9–11% vs 4–7%) but the US is first everywhere.
 - Variance: the handbook (Andrew's 4th video) says new channels need "several script formats and rotating packaging from day one", and also says that's his theory, not a YouTube rule. Applying it to the cat/chicken videos was my interpretation. Corrected advice: keep the "rewind" series, vary the hook, dangers, cards, ending and thumbnail style each video.
+
+## Dog/pet channel: name, profile picture, banner (Dec 25)
+Name checks on YouTube: "Rewound" (10+ channels, one already does "what if you were born as…"), "Pet Rewind" (taken), "Ancestor Mode" (15+), "Still Wild Inside"/"Wild Within" (taken), "Wildback" (taken).
+- PICK: **Pets Unwound** (no channel with this name; only "The Unwound Hound", a dog-calming music channel). Fits the rewind format, and works for dogs, cats and chickens.
+- Backup: "Unwound Pets".
+- Profile picture: a pet's face split down the middle. Left half: a golden retriever. Right half: a gray wolf. A small white rewind symbol (⏪) under the chin. Plain dark-teal background. No text.
+- Banner (2560x1440; keep everything important inside the middle 1546x423): left to right, a modern dog → a wolf → an Ice Age wolf, fading backward, with a rewind bar across the bottom. Text: "PETS UNWOUND". Tagline: "Every pet was once wild." Optional: "New video every week".
