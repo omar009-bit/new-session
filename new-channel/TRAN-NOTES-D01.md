@@ -3,7 +3,7 @@
 **3D, same quality as Extinct Newborn. This is a NEW channel; don't use Extinct Newborn branding.**
 
 Rules:
-1. **Frame 1 = the thumbnail:** golden retriever asleep on a couch, the tiny long-tailed ancestor on the armrest staring at it. Both big and clear.
+1. **Frame 1 = the thumbnail** (thumbnails/unwound/dog-frame1-no-text-BRIGHT.jpg): bright teal living room; the golden retriever AWAKE, eyes wide, nose to nose with the tiny ringed-tail ancestor standing on the armrest. Tight close-up, both big and clear.
 2. **The same golden retriever and couch come back** after every card ("IT'S STILL IN YOUR DOG #1–5"). They're the anchor of the video.
 3. **One "rewind" transition style**, used every time (the scene plays backwards and dissolves). Make it recognisable.
 4. **Every ancestor faces a real danger on screen:** tar pit, Epicyon, the fanged hunter, the bird of prey.
