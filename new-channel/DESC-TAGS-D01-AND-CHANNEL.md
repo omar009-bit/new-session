@@ -17,12 +17,12 @@ animal evolution, evolution of dogs, dog ancestors, animal ancestors, prehistori
 ## Video 1
 
 ### Title
-Your Dog, Rewound 50 Million Years
+What Was Your Dog 50 Million Years Ago?
 
 ### Description
 This is your dog. And this tiny animal smaller than a house cat... is also your dog.
 
-We rewind the dog on your couch, one ancestor at a time: a sick Ice Age puppy that people refused to give up on, a tar pit full of dire wolves, a land bridge between two continents, giant bone-crushing dogs, and finally the little tree-climber at the very bottom of the family. Every stop left something behind in your dog that you can check tonight.
+This is the reverse evolution of the dog on your couch, one ancestor at a time: a sick Ice Age puppy that people refused to give up on, a tar pit full of dire wolves, a land bridge between two continents, giant bone-crushing dogs, and finally the little tree-climber at the very bottom of the family. Every stop left something behind in your dog that you can check tonight.
 
 Which animal should we unwind next? Tell us in the comments.
 
@@ -78,4 +78,4 @@ Everything else was built for this video.
 #dogs #evolution #animals
 
 ### Tags
-your dog rewound, dog evolution, evolution of dogs, where did dogs come from, dog ancestors, dogs 50 million years ago, dire wolf, dire wolves la brea, bonn oberkassel puppy, first dog, hesperocyon, epicyon, miacid, ice age dogs, how wolves became dogs, dog domestication, dewclaw, why dogs have dewclaws, dog and cat common ancestor, animal evolution 3d, prehistoric animals, animals unwound
+what was your dog 50 million years ago, reverse evolution, dog reverse evolution, golden retriever reverse evolution, dog evolution, evolution of dogs, where did dogs come from, dog ancestors, dogs 50 million years ago, dire wolf, dire wolves la brea, bonn oberkassel puppy, first dog, hesperocyon, epicyon, miacid, ice age dogs, how wolves became dogs, dog domestication, dewclaw, why dogs have dewclaws, dog and cat common ancestor, animal evolution 3d, prehistoric animals, animals unwound

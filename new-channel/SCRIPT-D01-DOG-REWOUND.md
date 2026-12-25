@@ -1,4 +1,4 @@
-# New channel, video 1: Your Dog, Rewound 50 Million Years
+# New channel, video 1: What Was Your Dog 50 Million Years Ago?
 
 Format: narrated 3D story. Start with a pet everyone knows, rewind one ancestor at a time. Each stop is a scene with danger, and most stops end with an "IT'S STILL IN YOUR DOG" card (something the viewer can check on their own dog tonight). Runs ~10 min at 165 wpm.
 
