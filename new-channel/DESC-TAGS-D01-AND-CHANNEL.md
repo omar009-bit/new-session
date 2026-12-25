@@ -43,7 +43,37 @@ Sources:
 - Perri et al. (2021), Nature: dire wolf genetics
 - Bergström et al. (2022): dog domestication
 
-3D models: [Sketchfab credits, CC BY, add each model's name, author and link here]
+3D MODEL CREDITS
+All models licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Models were recoloured, re-shaped, re-posed and animated for this video.
+
+• Golden retriever, Bonn puppy and early village dogs, Eucyon, Epicyon, Leptocyon, Hesperocyon, saber-toothed nimravid, entelodont, miacid: 3D models created with Meshy (CC BY 4.0), modified
+https://www.meshy.ai
+
+• Gray wolf, dire wolves; source of the walk/run motion for the golden retriever and all extinct animals: "Gray Wolf (Northwestern Wolf) Rigged, Animated" by Animal Animator
+https://sketchfab.com/3d-models/gray-wolf-northwestern-wolf-rigged-animated-747ff8f2e4ca4a4c8df2ae315db97c7b
+
+• Cat family branch and house cat: "Siberian Tiger - Rigged, Animated, Fur (Amur)" by Animal Animator
+https://sketchfab.com/3d-models/siberian-tiger-rigged-animated-fur-amur-860f119b7a9f485096136789eedee908
+
+• Hyena: "Elder Spotted Hyena (Crocuta) - Sculpted, Furry" by Animal Animator
+https://sketchfab.com/3d-models/elder-spotted-hyena-crocuta-sculpted-furry-dc49d898720f4b1297d7ee22452c9452
+
+• Bird of prey: "Bald Eagle" by ucdavisterc
+https://sketchfab.com/3d-models/bald-eagle-8874cfcf83a54575ba8068376f8a63a8
+
+• Bison in the tar pit: "Animated Free Bison" by Anees Animates
+https://sketchfab.com/3d-models/animated-free-bison-be2dcd97db1c4b9c91a7728d9bc89925
+
+• Bear: "Realistic Animated Bear 3D Model" by WildMesh 3D
+https://sketchfab.com/3d-models/realistic-animated-bear-3d-model-bffc3c87d2d148ff8533e1cc8a11c9f1
+
+• Seal: "Aniamted Seal" by igor-lir
+https://sketchfab.com/3d-models/aniamted-seal-28d9c15e455b4bbca3843ca1a3629b76
+
+• Human hand: "Claudia Rigged 002 - 3D Rigged Business Women" by Renderpeople
+https://sketchfab.com/3d-models/claudia-rigged-002-3d-rigged-business-women-c659bd0accab47c6bbe390cf822a2b92
+
+Everything else was built for this video.
 
 #dogs #evolution #animals
 
