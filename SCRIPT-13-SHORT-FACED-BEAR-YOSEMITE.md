@@ -27,12 +27,12 @@ You come out of the smoke at full speed, straight at her truck.
 [0:04 The bear SKIDS to a stop right at the truck's tailgate, gravel and ash flying, then RISES onto its hind legs, taller and taller until it towers over the cab (in time with 'And up. And up.'). It does NOT swipe or bite. Slow push-in on its face.]
 Then you stop. And you stand up. And up. And up. Eleven feet tall.
 
-This ranger has about ten seconds to decide whether you live or die. Her rifle is pointed at your chest. And no one alive has ever seen an animal like you.
+This ranger has about ten seconds to decide whether you live or die. Her rifle is pointed at your chest. And there's no other animal like you on Earth.
 
-[0:19 Freeze frame (no text). REWIND EFFECT (the shot plays backwards fast). Do NOT resolve the scene.]
+[0:18 Freeze frame (no text). REWIND EFFECT (the shot plays backwards fast). Do NOT resolve the scene.]
 In a few minutes, we'll come back to this road, and you'll find out what she does.
 
-[0:25 Hard cut to black, then the den.]
+[0:24 Hard cut to black, then the den.]
 But three years ago, you were small enough to fit in her hand.
 
 [0:29 A dark den under a granite boulder, snow blowing in. Text: '3 YEARS EARLIER · JANUARY · YOSEMITE, CALIFORNIA'. A tiny blind cub, alone, squirming.]
@@ -43,13 +43,13 @@ Blind. No teeth. Almost no fur. And alone. No mother is coming. A newborn cub wi
 [0:47 Text: 'GIANT SHORT-FACED BEAR · EXTINCT ~12,000 YEARS'. Frost forming on the cub's fur.]
 You're a giant short-faced bear. The first one in about twelve thousand years. And right now, you're losing heat fast.
 
-[0:54 The cub crawls out into the blizzard, nose up, sniffing, dragging itself across the snow toward a second boulder.]
+[0:53 The cub crawls out into the blizzard, nose up, sniffing, dragging itself across the snow toward a second boulder.]
 So you do the only thing you can do. You crawl out into the snow, and you follow your nose. Somewhere out there is a smell you already understand. Milk.
 
 [1:04 Second den: a black bear mother asleep with two tiny black cubs. Our cub (lighter, browner, longer legs) squeezes between them. Her eye opens. She sniffs it. Hold the pause.]
 Another den, under another boulder. Inside, a black bear mother is asleep with two tiny cubs of her own. You squeeze in between them. Her eyes open. She sniffs you. For a long time.
 
-[1:16 Her paw pulls it in against her belly.]
+[1:15 Her paw pulls it in against her belly.]
 Then she pulls you in with her paw.
 
 Black bear mothers have been known to adopt orphan cubs. Tonight, she adopts you.
@@ -57,7 +57,7 @@ Black bear mothers have been known to adopt orphan cubs. Tonight, she adopts you
 [1:23 Text card: 'RULE 1: FOLLOW YOUR NOSE'. Same card style for all 3 rules.]
 Rule one: follow your nose.
 
-[1:25 Spring. Melting snow, the family walks out of the den. Mother stops, sniffs the wind. Our cub is already a bit bigger than its siblings.]
+[1:24 Spring. Melting snow, the family walks out of the den. Mother stops, sniffs the wind. Our cub is already a bit bigger than its siblings.]
 April. The snow is melting, and your new family walks out of the den for the first time. Your mother keeps stopping to smell the wind. She's looking for one thing.
 
 [1:35 A big male black bear coming up the slope.]
@@ -66,31 +66,31 @@ And there it is. A big male black bear, coming up the slope. Males sometimes kil
 [1:44 Mother grunts; the two black cubs scramble straight up a pine. Our cub grabs the bark and slides down. Close-up: long legs, claws scraping.]
 Your mother grunts once, and your brother and sister shoot straight up a pine tree. That's what black bear cubs do. So you try it too. You grab the bark… and slide right back down. Your claws aren't made for this. Your legs are too long. You're stuck on the ground.
 
-[2:02 Male charges at the cub.]
+[2:01 Male charges at the cub.]
 The male sees you. He comes straight for you.
 
-[2:05 Mother slams into the male, roaring. Short, violent. He runs.]
+[2:04 Mother slams into the male, roaring. Short, violent. He runs.]
 And your mother charges. She slams into him, jaws open, roaring. Two hundred pounds of furious mother, and she doesn't stop until he turns around and runs.
 
-[2:14 Mother looks back at our cub. Quiet moment.]
+[2:13 Mother looks back at our cub. Quiet moment.]
 She looks back at you. You're the one who couldn't climb. You're the one who almost died. And she still came.
 
-[2:21 Yosemite Falls at full power, then the Merced River, fast and white. Text: 'MAY'.]
+[2:20 Yosemite Falls at full power, then the Merced River, fast and white. Text: 'MAY'.]
 May. The snow on the high peaks is melting, and Yosemite Falls, the tallest waterfall in North America, is roaring at full power. All that water ends up in the Merced River. And your family needs to cross it.
 
-[2:34 Mother and the two black cubs swim across and climb out.]
+[2:33 Mother and the two black cubs swim across and climb out.]
 Your mother goes first. Your brother and sister paddle hard behind her and climb out on the far bank.
 
-[2:41 Our cub steps in and is swept away instantly.]
+[2:40 Our cub steps in and is swept away instantly.]
 Then you step in, and the river takes you.
 
-[2:44 Underwater: rolling, bubbles, rapids ahead. Mother running along the bank.]
+[2:43 Underwater: rolling, bubbles, rapids ahead. Mother running along the bank.]
 It's freezing. It's fast. It rolls you under and drags you toward the rapids. You can't see. You can't breathe. Your mother is running along the bank, and she can't reach you.
 
 [2:54 Its back feet hit the riverbed. It stands, chest-deep, and walks out alone.]
 Then your back feet hit something. The bottom. Your long legs, the same ones that couldn't climb a tree, are long enough to stand where the others had to swim. You dig in. You push. And you walk out of that river on your own.
 
-[3:10 Yosemite Valley: El Capitan / Half Dome walls. Cars stopped on the road, people with phones.]
+[3:09 Yosemite Valley: El Capitan / Half Dome walls. Cars stopped on the road, people with phones.]
 Summer. Your family walks down into Yosemite Valley, under walls of granite three thousand feet high. Around four million people visit this park every year, and today, a lot of them stop their cars to watch you.
 
 [3:22 Bear jam: mother and three cubs crossing a meadow. Tourists point at the big one, twice the size of the others.]
@@ -101,45 +101,45 @@ That's you.
 [3:36 Quick map: North America lit from Alaska to Mexico. Then a size graphic: adult on all fours eye to eye with a man; standing, ~11 ft. Text: 'UP TO ~1 TON (biggest estimates)'.]
 Twelve thousand years ago, your kind lived all over North America, from Alaska to Mexico. On all fours, a big adult stood eye to eye with a grown man. Standing up, around eleven feet tall. The biggest ones may have weighed close to a ton.
 
-[3:52 Split: our bear vs a small spectacled bear (cream face markings) in the Andes. Text: 'CLOSEST LIVING RELATIVE: SPECTACLED BEAR'.]
+[3:51 Split: our bear vs a small spectacled bear (cream face markings) in the Andes. Text: 'CLOSEST LIVING RELATIVE: SPECTACLED BEAR'.]
 And your closest living relative isn't the black bear walking next to you. It's the spectacled bear, a small, shy bear that lives in the mountains of South America. Ancient DNA showed it in 2016.
 
-[4:04 Big '?' over the bear eating. Text: 'WHAT DID IT EAT?']
+[4:03 Big '?' over the bear eating. Text: 'WHAT DID IT EAT?']
 But there's one thing scientists still argue about. Nobody knows what you actually ate. Keep that question in mind. It's going to save your life.
 
-[4:12 Late summer meadow at dusk. Mother digging; the smallest cub wanders toward the trees.]
+[4:11 Late summer meadow at dusk. Mother digging; the smallest cub wanders toward the trees.]
 Late summer. Dusk in a meadow. Your mother is digging for roots, and your little sister wanders off toward the trees.
 
-[4:19 The grass moves.]
+[4:18 The grass moves.]
 Something in the grass moves with her.
 
-[4:22 Mountain lion, low, ears flat, stalking the little cub.]
+[4:21 Mountain lion, low, ears flat, stalking the little cub.]
 A mountain lion. Low, silent, ears flat. Mountain lions are known to hunt bear cubs, and your sister is the smallest thing in the meadow.
 
 It crouches. Its tail twitches.
 
-[4:32 Our cub rises on its hind legs, taller than its mother. Low angle.]
+[4:31 Our cub rises on its hind legs, taller than its mother. Low angle.]
 And you stand up.
 
 On your back legs, you're already taller than your mother. Taller than anything the lion has ever stalked. You don't roar. You don't charge. You just stand there and stare at it.
 
-[4:44 The lion freezes, then backs into the trees.]
+[4:43 The lion freezes, then backs into the trees.]
 The lion freezes. A mountain lion lives by not getting hurt. One bad injury, and it can't hunt. So it looks at you… and slips back into the trees.
 
-[4:54 Text card: 'RULE 2: STAND TALL'.]
+[4:53 Text card: 'RULE 2: STAND TALL'.]
 Rule two: stand tall.
 
-[4:55 1-second flash of the frame-1 shot (ranger, rifle, standing bear), then back.]
+[4:54 1-second flash of the frame-1 shot (ranger, rifle, standing bear), then back.]
 Remember that ranger with the rifle? Standing tall won't work on her.
 
-[4:59 Fall: black oaks, acorns, bears eating everywhere. Our bear eating a huge pile.]
+[4:58 Fall: black oaks, acorns, bears eating everywhere. Our bear eating a huge pile.]
 Fall. Every bear in Yosemite is eating. Before winter, a black bear can eat up to twenty thousand calories a day, mostly acorns from the black oaks. You eat more than your whole family put together.
 
 [5:11 Winter den, our bear barely fits, squeezed against the mother.]
 You sleep through your second winter in the den, squeezed against your mother. You barely fit.
 
-[5:17 Next summer: mother chases the black cubs away one by one, then turns to our bear, now three times her size. She charges anyway.]
-And the next summer, it's time. Your mother starts chasing her cubs away. She does it to your sister. She does it to your brother. Then she turns to you… and you're three times her size. She charges anyway. Just like she charged that male, three springs ago.
+[5:16 Next summer: mother chases the black cubs away one by one, then turns to our bear, now three times her size. She charges anyway.]
+And the next summer, it's time. Your mother starts chasing her cubs away. She does it to your sister. She does it to your brother. Then she turns to you… and you're three times her size. She charges anyway. Just like she charged that male, the spring you were born.
 
 [5:33 Our bear turns and walks away.]
 And you go.
@@ -166,7 +166,7 @@ You walk in.
 The black bears look up, and they leave. The coyote leaves. Even the ravens back off. Nobody argues with you.
 
 [6:16 Three quick labels flash: 'HUNTER?' 'PLANT-EATER?' 'GIANT SCAVENGER?' The last one stays.]
-And that's the answer to the question. Some scientists think your kind was a hunter. Others think you ate lots of plants. But one idea fits you perfectly: a giant that walked huge distances, followed its nose to the dead, and simply took them. Other animals made the kills. You took them away.
+And maybe that's the answer to the question. Some scientists think your kind was a hunter. Others think you ate lots of plants. But one idea fits you perfectly: a giant that walked huge distances, followed its nose to the dead, and simply took them. Other animals made the kills. You took them away.
 
 [6:34 Text card: 'RULE 3: LET OTHERS DO THE KILLING'.]
 Rule three: let others do the killing.
@@ -174,7 +174,7 @@ Rule three: let others do the killing.
 [6:36 A forest trail. Hiker comes around a bend, our bear ten feet away.]
 One morning on a trail, you come around a bend, and there's a hiker. Alone. Ten feet away.
 
-[6:42 Hiker raises her arms, shouts, backs away slowly.]
+[6:43 Hiker raises her arms, shouts, backs away slowly.]
 She does exactly what the signs in the park tell her to do. She doesn't run. She raises her arms over her head to look big. She shouts. She backs away slowly.
 
 [6:53 Our bear turns and walks off.]
@@ -196,7 +196,7 @@ One night, you smell a cooler inside a car. You hook your claws into the top of 
 But no black bear ever did it like this.
 
 [7:33 Morning: bear team around the wrecked car. Huge track in the mud. Biologist lays a ruler next to it.]
-The next morning, the park's bear team finds the car. Then they find your tracks in the mud. Now they believe her. A biologist kneels down and lays a ruler next to one print… and she goes quiet. It's not a black bear. It's not a grizzly. It's not anything she's seen in a book of living animals.
+The next morning, the park's bear team finds the car. Then they find your tracks in the mud. Now they believe her. A biologist kneels down and lays a ruler next to one print… and goes quiet. It's not a black bear. It's not a grizzly. It's not anything she's seen in a book of living animals.
 
 [7:52 Phone screens, news headlines (no real outlet names/logos). Then rangers firing paintballs; paint splashes on the bear; it runs.]
 Within a week, your picture is everywhere. The rangers shoot you with paintballs and rubber slugs to scare you away from people. It stings. You learn fast.
@@ -205,7 +205,7 @@ Within a week, your picture is everywhere. The rangers shoot you with paintballs
 In a few weeks, one of these rangers will be standing in front of you with a rifle.
 
 [8:08 Text: 'A FED BEAR IS A DEAD BEAR'.]
-But Yosemite has a saying: a fed bear is a dead bear. If a bear becomes dangerous, it has to be killed. And everyone knows that if you ever hurt someone, there's no other bear like you to replace you.
+Because Yosemite has a saying: a fed bear is a dead bear. If a bear becomes dangerous, it has to be killed. And everyone knows that if you ever hurt someone, there's no other bear like you to replace you.
 
 [8:21 Lightning on a ridge. Wildfire, orange sky, closed road, empty campground, deer and coyotes fleeing.]
 September. Lightning hits a ridge, and the forest catches fire. The smoke turns the sky orange. Roads close. Campgrounds empty. Every animal is running away from the flames.
@@ -260,7 +260,7 @@ Which extinct animal should be born today next? Tell me in the comments.
 | Shoulder height ~1.5–1.7 m (eye level with a man); standing ~3.4 m (~11 ft) | Confirmed (estimates) | Figueirido et al. 2010, J. Zoology; museum overviews |
 | Biggest may have weighed close to a ton | Confirmed (largest estimate ~957 kg; most were smaller) | Figueirido et al. 2010 |
 | Closest living relative is the spectacled bear (South America); ancient DNA, 2016 | Confirmed | Mitchell et al. 2016, Biology Letters |
-| Diet debated: hunter vs omnivore vs scavenger that stole kills | Confirmed (open debate) | Matheus 1995/2003; Figueirido et al. 2010 |
+| Diet debated: hunter vs omnivore vs scavenger that stole kills | Confirmed (open debate; the script says "maybe", not settled) | Matheus 1995/2003; Figueirido et al. 2010 |
 | Black bear mothers sometimes adopt orphan cubs | Confirmed (documented in the wild and used by rehabbers) | State wildlife agency / bear research reports |
 | Black bear cubs born in winter dens, blind, nearly hairless | Confirmed | NPS black bear pages |
 | Adult male black bears sometimes kill cubs; cubs escape up trees | Confirmed | NPS / black bear research |
