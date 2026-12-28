@@ -4,7 +4,7 @@ Editor version. Brackets = visuals and timing. Narration is identical to SCRIPT-
 
 **Place:** Yosemite National Park, California. Not used by any short-faced bear video (Dec 25 check). Competitors used Katmai/Alaska (Fossil Wakes, Misplaced Era), Yellowstone (More Wild) and Canada (Spinosnack).
 
-**The one thing we're testing (script format):** an OPEN LOOP. Frame 1 shows the climax (a ranger with a rifle facing the standing bear) but does NOT resolve it: "In a few minutes, we'll come back to this road." It pays off at ~8:44, with two reminders on the way (~4:49 and ~7:55). In video 12 we used up the thumbnail moment at 0:10, and 43% of viewers left in the first 24 seconds.
+**The one thing we're testing (script format):** an OPEN LOOP. Frame 1 shows the climax (a ranger with a rifle facing the standing bear) but does NOT resolve it: "In a few minutes, we'll come back to this road." It pays off at ~8:46, with two reminders on the way (~4:51 and ~7:57). In video 12 we used up the thumbnail moment at 0:10, and 43% of viewers left in the first 24 seconds.
 
 **Lessons from the video 12 retention graph:**
 - No science or explanation block before 2:00. The first science block is at ~3:03, during the bear jam.
@@ -12,7 +12,7 @@ Editor version. Brackets = visuals and timing. Narration is identical to SCRIPT-
 - Danger on screen through the first 3 minutes: cold → a male bear → the river.
 - Every opponent appears ONCE: male black bear, river, mountain lion, other scavengers at the rockfall, rangers.
 
-**Length:** 1,723 words. Video 12's voice read at ~177 words a minute, so this is ~9:43, about 10:00 with pauses. Times below are at 177 wpm. Don't trim.
+**Length:** 1,727 words. Video 12's voice read at ~177 words a minute, so this is ~9:43, about 10:00 with pauses. Times below are at 177 wpm. Don't trim.
 
 **Animation notes:**
 - **Short-faced bear look:** very long legs, short deep muzzle, a tall build (it looks "high" off the ground compared with a grizzly), and light brown fur. It must NOT look like a grizzly with a hump.
