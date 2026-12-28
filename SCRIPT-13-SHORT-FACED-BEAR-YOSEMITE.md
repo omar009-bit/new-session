@@ -4,14 +4,15 @@ Editor version. Brackets = visuals and timing. Narration is identical to SCRIPT-
 
 **Place:** Yosemite National Park, California. Not used by any short-faced bear video (Dec 25 check). Competitors used Katmai/Alaska (Fossil Wakes, Misplaced Era), Yellowstone (More Wild) and Canada (Spinosnack).
 
-**The one thing we're testing (script format):** an OPEN LOOP. Frame 1 shows the climax (a ranger with a rifle facing the standing bear) but does NOT resolve it: "In a few minutes, we'll come back to this road." It pays off at ~8:15. In video 12 we used up the thumbnail moment at 0:10, and 43% of viewers left in the first 24 seconds.
+**The one thing we're testing (script format):** an OPEN LOOP. Frame 1 shows the climax (a ranger with a rifle facing the standing bear) but does NOT resolve it: "In a few minutes, we'll come back to this road." It pays off at ~8:44, with two reminders on the way (~4:49 and ~7:55). In video 12 we used up the thumbnail moment at 0:10, and 43% of viewers left in the first 24 seconds.
 
 **Lessons from the video 12 retention graph:**
 - No science or explanation block before 2:00. The first science block is at ~3:03, during the bear jam.
+- Frame 1 MOVES (the bear rising onto its hind legs) and is brightly lit, not a dark still standoff.
 - Danger on screen through the first 3 minutes: cold → a male bear → the river.
 - Every opponent appears ONCE: male black bear, river, mountain lion, other scavengers at the rockfall, rangers.
 
-**Length:** 1,691 words. Video 12's voice read at ~177 words a minute, so this is ~9:33, about 10:00 with pauses. Times below are at 177 wpm. Don't trim.
+**Length:** 1,721 words. Video 12's voice read at ~177 words a minute, so this is ~9:43, about 10:00 with pauses. Times below are at 177 wpm. Don't trim.
 
 **Animation notes:**
 - **Short-faced bear look:** very long legs, short deep muzzle, a tall build (it looks "high" off the ground compared with a grizzly), and light brown fur. It must NOT look like a grizzly with a hump.
@@ -20,7 +21,7 @@ Editor version. Brackets = visuals and timing. Narration is identical to SCRIPT-
 
 ## Script
 
-[0:00 FRAME 1 = THE THUMBNAIL. Night, orange smoky sky. A park ranger's pickup with headlights on, a dead deer in the truck bed. The ADULT bear standing on its hind legs beside the truck, towering over the cab, big and clear in frame. A ranger (woman, flat hat) below it, rifle raised. Freeze for half a second, then slow push-in on the bear's face.]
+[0:00 FRAME 1 = THE THUMBNAIL, BUT MOVING. Night road, wildfire glow on the horizon, embers drifting. A park ranger's pickup, headlights on, a dead deer in the truck bed. ACTION FROM FRAME 1: the ADULT bear is RISING from all fours onto its hind legs in the headlights, getting taller and taller until it towers over the truck cab (done by ~0:02). The ranger (woman, flat hat) stumbles back one step and snaps her rifle up. The bear does NOT charge or swipe: it just stands. LIGHTING: headlights + orange fire glow light the bear strongly from the front, fur clearly visible; smoke only in the background, never over the bear. Must read clearly on a phone. Then slow push-in on the bear's face.]
 This ranger has about ten seconds to decide whether you live or die.
 
 You're standing eleven feet tall beside her truck. Her rifle is pointed at your chest. And no one alive has ever seen an animal like you.
@@ -125,120 +126,127 @@ The lion freezes. A mountain lion lives by not getting hurt. One bad injury, and
 [4:47 Text card: 'RULE 2: STAND TALL'.]
 Rule two: stand tall.
 
-[4:49 Fall: black oaks, acorns, bears eating everywhere. Our bear eating a huge pile.]
+[4:49 1-second flash of the frame-1 shot (ranger, rifle, standing bear), then back.]
+Remember that ranger with the rifle? Standing tall won't work on her.
+
+[4:53 Fall: black oaks, acorns, bears eating everywhere. Our bear eating a huge pile.]
 Fall. Every bear in Yosemite is eating. Before winter, a black bear can eat up to twenty thousand calories a day, mostly acorns from the black oaks. You eat more than your whole family put together.
 
-[5:01 Winter den, our bear barely fits, squeezed against the mother.]
+[5:05 Winter den, our bear barely fits, squeezed against the mother.]
 You sleep through your second winter in the den, squeezed against your mother. You barely fit.
 
-[5:06 Next summer: mother chases the black cubs away one by one, then turns to our bear, now three times her size. She charges anyway.]
+[5:10 Next summer: mother chases the black cubs away one by one, then turns to our bear, now three times her size. She charges anyway.]
 And the next summer, it's time. Your mother starts chasing her cubs away. She does it to your sister. She does it to your brother. Then she turns to you… and you're three times her size. She charges anyway. Just like she charged that male, three springs ago.
 
-[5:23 Our bear turns and walks away.]
+[5:27 Our bear turns and walks away.]
 And you go.
 
-[5:24 Wide shot: our bear alone on a granite ridge.]
+[5:28 Wide shot: our bear alone on a granite ridge.]
 For the first time since the night you were born, you're alone.
 
-[5:28 Night: a house-sized granite slab breaks off the valley wall and crashes onto the rock slope below. Dust cloud.]
+[5:32 Night: a house-sized granite slab breaks off the valley wall and crashes onto the rock slope below. Dust cloud.]
 Yosemite's cliffs are always moving. Dozens of rockfalls are recorded here every year. And one night, a slab of granite the size of a house breaks off the valley wall and explodes onto the talus below.
 
-[5:40 Morning: a deer under the rocks.]
+[5:44 Morning: a deer under the rocks.]
 In the morning, a deer is lying under the rocks.
 
-[5:43 Miles away: our bear's nose up. Then long strides across the valley floor.]
+[5:47 Miles away: our bear's nose up. Then long strides across the valley floor.]
 You're miles away. But you smell it. And your long legs eat up those miles like nothing.
 
-[5:49 At the rockfall: two black bears feeding, ravens, a coyote circling.]
+[5:53 At the rockfall: two black bears feeding, ravens, a coyote circling.]
 By the time you get there, you're not the first. Two black bears are already tearing at the deer. Ravens are everywhere. A coyote circles.
 
-[5:57 Our bear walks in.]
+[6:02 Our bear walks in.]
 You walk in.
 
-[5:58 Everything leaves. Our bear eats alone.]
+[6:03 Everything leaves. Our bear eats alone.]
 The black bears look up, and they leave. The coyote leaves. Even the ravens back off. Nobody argues with you.
 
-[6:05 Three quick labels flash: 'HUNTER?' 'PLANT-EATER?' 'GIANT SCAVENGER?' The last one stays.]
+[6:09 Three quick labels flash: 'HUNTER?' 'PLANT-EATER?' 'GIANT SCAVENGER?' The last one stays.]
 And that's the answer to the question. Some scientists think your kind was a hunter. Others think you ate lots of plants. But one idea fits you perfectly: a giant that walked huge distances, followed its nose to the dead, and simply took them. Other animals made the kills. You took them away.
 
-[6:23 Text card: 'RULE 3: LET OTHERS DO THE KILLING'.]
+[6:27 Text card: 'RULE 3: LET OTHERS DO THE KILLING'.]
 Rule three: let others do the killing.
 
-[6:26 A forest trail. Hiker comes around a bend, our bear ten feet away.]
+[6:30 A forest trail. Hiker comes around a bend, our bear ten feet away.]
 One morning on a trail, you come around a bend, and there's a hiker. Alone. Ten feet away.
 
-[6:32 Hiker raises her arms, shouts, backs away slowly.]
+[6:36 Hiker raises her arms, shouts, backs away slowly.]
 She does exactly what the signs in the park tell her to do. She doesn't run. She raises her arms over her head to look big. She shouts. She backs away slowly.
 
-[6:43 Our bear turns and walks off.]
+[6:47 Our bear turns and walks off.]
 And it works. You know this trick. You used it on a mountain lion. Somebody standing tall, staring you down. You turn around and walk the other way.
 
-[6:52 Ranger station at night, hiker talking, ranger shaking his head.]
+[6:56 Ranger station at night, hiker talking, ranger shaking his head.]
 That night, she tells the rangers what she saw. They don't believe her.
 
 Not yet.
 
 But the best smells in Yosemite aren't in the forest.
 
-[7:01 Night parking lot, moonlight.]
+[7:05 Night parking lot, moonlight.]
 They're in the parking lots.
 
-[7:02 Our bear hooks its claws into the top of a car door and peels it back. Cooler inside.]
+[7:06 Our bear hooks its claws into the top of a car door and peels it back. Cooler inside.]
 One night, you smell a cooler inside a car. You hook your claws into the top of the door and peel it back like a can lid. Yosemite's black bears figured out this trick long ago. In 1998, bears broke into cars and campsites here more than fifteen hundred times.
 
 But no black bear ever did it like this.
 
-[7:22 Morning: bear team around the wrecked car. Huge track in the mud. Biologist lays a ruler next to it.]
+[7:26 Morning: bear team around the wrecked car. Huge track in the mud. Biologist lays a ruler next to it.]
 The next morning, the park's bear team finds the car. Then they find your tracks in the mud. Now they believe her. A biologist kneels down and lays a ruler next to one print… and she goes quiet. It's not a black bear. It's not a grizzly. It's not anything she's seen in a book of living animals.
 
-[7:42 Phone screens, news headlines (no real outlet names/logos). Then rangers firing paintballs; paint splashes on the bear; it runs.]
+[7:46 Phone screens, news headlines (no real outlet names/logos). Then rangers firing paintballs; paint splashes on the bear; it runs.]
 Within a week, your picture is everywhere. The rangers shoot you with paintballs and rubber slugs to scare you away from people. It stings. You learn fast.
 
-[7:51 Text: 'A FED BEAR IS A DEAD BEAR'.]
+[7:55 A ranger loading a rifle in the station, close on her face (same ranger as frame 1).]
+In a few weeks, one of these rangers will be standing in front of you with a rifle.
+
+[8:01 Text: 'A FED BEAR IS A DEAD BEAR'.]
 But Yosemite has a saying: a fed bear is a dead bear. If a bear becomes dangerous, it has to be killed. And everyone knows that if you ever hurt someone, there's no other bear like you to replace you.
 
-[8:05 Lightning on a ridge. Wildfire, orange sky, closed road, empty campground, deer and coyotes fleeing.]
+[8:15 Lightning on a ridge. Wildfire, orange sky, closed road, empty campground, deer and coyotes fleeing.]
 September. Lightning hits a ridge, and the forest catches fire. The smoke turns the sky orange. Roads close. Campgrounds empty. Every animal is running away from the flames.
 
-[8:14 Our bear walking INTO the smoke.]
+[8:24 Our bear walking INTO the smoke.]
 You walk toward them.
 
 The burned ground is full of animals the fire caught. And you can smell every one of them.
 
-[8:22 Smoky road at night. A red 'SPEEDING KILLS BEARS' sign. A ranger loading a dead deer into her truck bed.]
+[8:32 Smoky road at night. A red 'SPEEDING KILLS BEARS' sign. A ranger loading a dead deer into her truck bed.]
 That night, on a smoky road, you smell something else. A deer, hit by a car. Next to a red sign that says SPEEDING KILLS BEARS. A ranger has just loaded it into her truck.
 
-[8:33 SAME SHOT AS FRAME 1. Headlights, rifle, the bear standing.]
+[8:44 SAME SHOT AS FRAME 1. Headlights, rifle, the bear standing.]
 And now we're back where we started.
 
 Her headlights. Her rifle. You, standing eleven feet tall.
 
-[8:39 Close-up: her finger on the trigger. Then the bear's face: nostrils flaring, eyes going PAST her to the truck bed.]
+[8:49 Close-up: her finger on the trigger. Then the bear's face: nostrils flaring, eyes going PAST her to the truck bed.]
 Ten seconds.
 
 Her finger is on the trigger. But she's watching your face. And she notices something. You're not looking at her. Your nose is up, and your eyes are on the back of her truck.
 
-[8:51 She lowers the rifle, backs up, drops the tailgate, rolls the deer onto the road, steps away.]
+[9:01 She lowers the rifle, backs up, drops the tailgate, rolls the deer onto the road, steps away.]
 You don't want her. You want the deer.
 
-[8:54 The bear drops to four legs, takes the deer in its jaws, walks into the smoke.]
+[9:04 The bear drops to four legs, takes the deer in its jaws, walks into the smoke.]
 Slowly, she lowers the rifle. She backs up. She reaches over, drops the tailgate, rolls the deer onto the road… and steps away.
 
-[9:02 California state flag with the grizzly. Text: '~10,000 GRIZZLIES IN 1850 → 0 BY THE 1920s'.]
+[9:12 California state flag with the grizzly. Text: '~10,000 GRIZZLIES IN 1850 → 0 BY THE 1920s'.]
 You drop to all fours. You take the deer. And you walk off into the smoke.
 
 California once had about ten thousand grizzly bears. By the 1920s, every one of them was gone. Today, the only grizzly left in California is the one on the state flag.
 
-[9:17 The 3 rule cards flash quickly, one per sentence.]
+[9:28 The 3 rule cards flash quickly, one per sentence.]
 Tonight, someone made a different choice.
 
-[9:20 Dawn. The bear walking under Half Dome. Hold.]
+[9:30 Dawn. The bear walking under Half Dome. Hold.]
 Follow your nose. Stand tall. Let others do the killing.
 
-[9:23 End screen.]
+[9:33 End screen.]
 And when someone finally looks you in the face… let them see what you're really after.
 
 Which extinct animal should be born today next? Tell me in the comments.
+
 
 ## Fact check
 
