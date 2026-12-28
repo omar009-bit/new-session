@@ -17,7 +17,7 @@ animal evolution, evolution of dogs, dog ancestors, animal ancestors, prehistori
 ## Video 1
 
 ### Title
-What Was Your Dog 50 Million Years Ago?
+What Was Your Dog 50 Million Years Ago? (Reverse Evolution)
 
 ### Description
 This is your dog. And this tiny animal smaller than a house cat... is also your dog.
