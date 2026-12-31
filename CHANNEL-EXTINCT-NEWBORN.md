@@ -103,3 +103,10 @@ Lessons for the next script:
 2. No science or explanation block in the first 2 minutes. One short line max, and only inside action.
 3. Front-load the action: there should be danger on screen in every shot of the first 2 minutes.
 This matches the planned variable test (script format: a clear goal or open loop in the first 10 seconds).
+
+## Video 13 (short-faced bear, Yosemite) first read (Dec 31)
+- 1.1K impressions, CTR 3.6% (climbing to ~8% on the latest day, small sample), 149 views, 62 engaged views.
+- AVD 3:36 = 35% (video 12 was ~30%). Studio: "1:18 more than usual". Best retention on the channel so far.
+- Retention: ~95% → ~47% between 0:10 and 0:45 (right after the rewind and the cut to the quiet den). Second dip to ~27% around 2:40–3:20 (end of the river, start of the bear jam). Then flat ~30% to 6:30, then RISES to 35–45% from ~6:40 to 9:45: people skipping ahead to the ranger payoff. The open loop works, but "we'll come back to this road" also tells people where to skip.
+- Frame 1 in the final edit (bear walking toward a white SUV, ranger far away) doesn't match the thumbnail (bear charging, green truck, ranger close).
+- Lessons: no quiet scene right after the cold open (keep danger on screen until ~1:00); don't announce when the payoff comes; frame 1 must match the thumbnail exactly.
